@@ -35,7 +35,7 @@ The final module covers big data processing using Apache Spark, which is an open
 
 In addition to the course curriculum, we offer a variety of expert facilities to help you succeed. Our online learning platform is accessible from anywhere, so you can learn at your own pace on your own schedule. We also provide access to a community of fellow learners, so you can connect with others who share your passion for data science.
 
-Don't miss out on the opportunity to become a skilled data scientist with [dataisgood](https://dataisgood.com/).
+Don't miss out on the opportunity to become a skilled data scientist check more about[dataisgood](https://dataisgood.com/).
 
 
 
