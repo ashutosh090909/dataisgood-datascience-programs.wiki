@@ -1,4 +1,4 @@
-Discover the Importance and Benefits of Data Science with **https://dataisgood.com**
+Discover the Importance and Benefits of Data Science with dataisgood
 ##  Introduction
 
 Data science is a rapidly growing field that is changing the way we live and work. It is the process of extracting insights and knowledge from data using a combination of statistical, mathematical, and computational techniques. Data science is becoming increasingly important in today's world, as more and more organizations are collecting vast amounts of data and need skilled professionals to help them make sense of it all.
