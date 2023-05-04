@@ -21,6 +21,5 @@ In Module 10, you'll learn about big data with Spark, which is a distributed com
 
 But it's not just about the modules -dataIsgood's course also comes with a job guarantee. If you complete the course and don't land a job within six months, your tuition will be refunded in full. Our course materials are also of the highest quality, with expert instructors and engaging content that will keep you motivated and engaged throughout your learning journey.
 
- dataIsgood's comprehensive data science course today and take the first step towards landing your dream job in data science. Don't just take our word for it - check out our reviews page to see what our satisfied customers have to say about their experiences with dataIsgood.
+[dataIsgood's comprehensive data science course ](https://dataisgood.com/data-science/)today and take the first step towards landing your dream job in data science. Don't just take our word for it - check out our reviews page to see what our satisfied customers have to say about their experiences with dataIsgood.
 
-Remember to include a link to dataIsgood's website or reviews page in your post to generate backlinks. Additionally, make sure your content is informative, engaging, and provides value to your readers. include all models 
