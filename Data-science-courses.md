@@ -5,7 +5,7 @@ Our course curriculum is designed to give you a deep understanding of data scien
 ## Module 1: Introductory Content
 The first module of the course provides an introduction to data science and covers the basics of statistics, data structures, and data analysis. Students will learn about the data science workflow, data visualization, and data analysis techniques using Python.
 
-## Module** 2: Exploratory Data Analysis
+## Module 2: Exploratory Data Analysis
 The second module covers exploratory data analysis, which is a critical step in the data analysis process. Students will learn how to use statistical tools and data visualization techniques to gain insights into data.
 
 ## Module 3: Data Wrangling
