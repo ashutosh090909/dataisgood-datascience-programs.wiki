@@ -33,6 +33,7 @@ If you're interested in getting started in data science, there are several steps
 
 By extracting insights and knowledge from data, organizations can drive innovation, improve decision-making, optimize performance, and enable predictive analytics. If you're interested in getting started in data science, there are several steps you can take, including learning the fundamentals, getting hands-on experience, joining our community, and taking courses or enrolling in a coaching program.
  Checkout more at [dataisgood](https://dataisgood.com/), we offer comprehensive data science coaching programs that can help you develop the skills you need to succeed in this exciting field.
-Read more for [dataisgood review](https://dataisgood.com/reviews/)
+
+Read more [dataisgood review](https://dataisgood.com/reviews/)
 
 
