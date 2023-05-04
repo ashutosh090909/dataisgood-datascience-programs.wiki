@@ -32,6 +32,6 @@ If you're interested in getting started in data science, there are several steps
 **Take Courses or Enroll in a Coaching Program**: Consider taking online courses or enrolling in a coaching program, such as those offered at [your website], to deepen your knowledge and advance your skills in data science.
 
 By extracting insights and knowledge from data, organizations can drive innovation, improve decision-making, optimize performance, and enable predictive analytics. If you're interested in getting started in data science, there are several steps you can take, including learning the fundamentals, getting hands-on experience, joining our community, and taking courses or enrolling in a coaching program.
- At **https://dataisgood.com/data-science**, we offer comprehensive data science coaching programs that can help you develop the skills you need to succeed in this exciting field.
+ Checkout more at **https://dataisgood.com/data-science**, we offer comprehensive data science coaching programs that can help you develop the skills you need to succeed in this exciting field.
 
 
