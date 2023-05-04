@@ -9,7 +9,7 @@ In Module 4, where you'll learn about statistics and hypothesis testing, which a
 
 In Module 5, you'll delve into advanced machine learning techniques, which will enable you to build predictive models and make data-driven decisions.
 
-In Module 6 will cover natural language processing, which is a rapidly growing field with applications in areas such as sentiment analysis and language translation.
+In Module 6 will cover [natural language processing](https://dataisgood.com/natural-language-processing/), which is a rapidly growing field with applications in areas such as sentiment analysis and language translation.
 
 In Module 7 is an introduction to deep learning, which is a subfield of machine learning that involves building and training neural networks.
 
