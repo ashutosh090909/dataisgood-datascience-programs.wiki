@@ -3,8 +3,6 @@ Welcome to the dataisgood-datascience-programs wiki! Discover the Importance and
 
 Data science is a rapidly growing field that is changing the way we live and work. It is the process of extracting insights and knowledge from data using a combination of statistical, mathematical, and computational techniques. Data science is becoming increasingly important in today's world, as more and more organizations are collecting vast amounts of data and need skilled professionals to help them make sense of it all.
 
-At **https://dataisgood.com/data-science**, we offer comprehensive data science coaching programs that can help you develop the skills you need to succeed in this exciting field.
-
 ## What is Data Science
 
 Data science is a multidisciplinary field that combines elements of statistics, computer science, and domain-specific knowledge to extract insights from data. It involves the collection, cleaning, processing, and analysis of data to uncover patterns and relationships that can be used to inform decision-making.
